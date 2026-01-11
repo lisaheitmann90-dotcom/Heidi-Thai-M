@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
-import WelcomeScreen from './components/WelcomeScreen';
-import DayCard from './components/DayCard';
+import WelcomeScreen from './WelcomeScreen';
+import DayCard from './DayCard';
 import { ITINERARY_DATA, Icons } from './constants';
 import { View } from './types';
 
